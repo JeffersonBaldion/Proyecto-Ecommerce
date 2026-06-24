@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce de Calzado Deportivo",
+  "description": "Prototipo funcional de tienda de zapatos deportivos con carrito, pasarela de pago, reseñas, filtros, modo oscuro, gestionado con Redux Toolkit y React Query.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
